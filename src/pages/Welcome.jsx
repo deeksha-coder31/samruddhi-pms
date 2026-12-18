@@ -41,7 +41,7 @@ export default function Welcome() {
 
   return (
     <div className="lx">
-      <header className={"lx-top " + (showLogin ? "on" : "")}>
+      <header className={"lx-top on " + (showLogin ? "scrolled" : "")}>
         <div className="lx-wrap">
           <a className="lx-brand" href="#top" onClick={(e) => { e.preventDefault(); window.scrollTo({ top: 0, behavior: "smooth" }); }}>
             <div className="lx-mark">S</div>
@@ -52,7 +52,7 @@ export default function Welcome() {
             <a href="#plans" onClick={go("plans")}>Returns</a>
             <a href="#journey" onClick={go("journey")}>How it works</a>
           </nav>
-          <button className="btn lux lx-login" onClick={() => setLogin(true)} tabIndex={showLogin ? 0 : -1}>
+          <button className="btn lux lx-login" onClick={() => setLogin(true)}>
             <Icon name="user" /> Login
           </button>
         </div>
