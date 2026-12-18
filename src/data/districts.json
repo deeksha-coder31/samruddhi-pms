@@ -1,0 +1,126 @@
+[
+  {
+    "code": "BGK",
+    "name": "Bagalkote"
+  },
+  {
+    "code": "BLY",
+    "name": "Ballari"
+  },
+  {
+    "code": "BGM",
+    "name": "Belagavi"
+  },
+  {
+    "code": "BRR",
+    "name": "Bengaluru Rural"
+  },
+  {
+    "code": "BUR",
+    "name": "Bengaluru Urban"
+  },
+  {
+    "code": "BDR",
+    "name": "Bidar"
+  },
+  {
+    "code": "CMN",
+    "name": "Chamarajanagar"
+  },
+  {
+    "code": "CBP",
+    "name": "Chikkaballapura"
+  },
+  {
+    "code": "CKM",
+    "name": "Chikkamagaluru"
+  },
+  {
+    "code": "CTA",
+    "name": "Chitradurga"
+  },
+  {
+    "code": "DKA",
+    "name": "Dakshina Kannada"
+  },
+  {
+    "code": "DVG",
+    "name": "Davanagere"
+  },
+  {
+    "code": "DWD",
+    "name": "Dharwad"
+  },
+  {
+    "code": "GDG",
+    "name": "Gadag"
+  },
+  {
+    "code": "HSN",
+    "name": "Hassan"
+  },
+  {
+    "code": "HVR",
+    "name": "Haveri"
+  },
+  {
+    "code": "KLB",
+    "name": "Kalaburagi"
+  },
+  {
+    "code": "KDG",
+    "name": "Kodagu"
+  },
+  {
+    "code": "KLR",
+    "name": "Kolar"
+  },
+  {
+    "code": "KPL",
+    "name": "Koppal"
+  },
+  {
+    "code": "MDY",
+    "name": "Mandya"
+  },
+  {
+    "code": "MYS",
+    "name": "Mysuru"
+  },
+  {
+    "code": "RCR",
+    "name": "Raichur"
+  },
+  {
+    "code": "RMN",
+    "name": "Ramanagara"
+  },
+  {
+    "code": "SMG",
+    "name": "Shivamogga"
+  },
+  {
+    "code": "TMK",
+    "name": "Tumakuru"
+  },
+  {
+    "code": "UDP",
+    "name": "Udupi"
+  },
+  {
+    "code": "UKA",
+    "name": "Uttara Kannada"
+  },
+  {
+    "code": "VJN",
+    "name": "Vijayanagara"
+  },
+  {
+    "code": "VJP",
+    "name": "Vijayapura"
+  },
+  {
+    "code": "YDG",
+    "name": "Yadgir"
+  }
+]

@@ -1,0 +1,38 @@
+[
+  {
+    "id": "CRM-BUR-01",
+    "name": "Kavya R",
+    "phone": "9000000002",
+    "dist": "BUR"
+  },
+  {
+    "id": "CRM-MYS-01",
+    "name": "Naveen Kumar",
+    "phone": "9000000003",
+    "dist": "MYS"
+  },
+  {
+    "id": "CRM-TMK-01",
+    "name": "Rekha S",
+    "phone": "9000000004",
+    "dist": "TMK"
+  },
+  {
+    "id": "CRM-BGM-01",
+    "name": "Santosh Patil",
+    "phone": "9000000005",
+    "dist": "BGM"
+  },
+  {
+    "id": "CRM-DKA-01",
+    "name": "Ashwin Rai",
+    "phone": "9000000006",
+    "dist": "DKA"
+  },
+  {
+    "id": "CRM-DWD-01",
+    "name": "Prema Hiremath",
+    "phone": "9000000007",
+    "dist": "DWD"
+  }
+]

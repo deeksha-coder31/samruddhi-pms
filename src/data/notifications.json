@@ -1,0 +1,41 @@
+{
+  "admin": [
+    {
+      "t": "New investment request",
+      "b": "Vinay Kulkarni · ₹10 L · 1 ID",
+      "on": "2026-11-02",
+      "r": false,
+      "go": "requests"
+    },
+    {
+      "t": "Withdrawal request",
+      "b": "Anil Kumar H · Principal",
+      "on": "2026-10-28",
+      "r": false,
+      "go": "withdrawals"
+    },
+    {
+      "t": "New query",
+      "b": "Ramesh Gowda · November ROI date",
+      "on": "2026-11-03",
+      "r": false,
+      "go": "queries"
+    }
+  ],
+  "investor": [
+    {
+      "t": "October ROI released",
+      "b": "₹60,000 credited for your 2 IDs to SBI ****4521",
+      "on": "2026-10-31",
+      "r": false,
+      "go": "returns"
+    },
+    {
+      "t": "Phase 2 bookings open",
+      "b": "Samruddhi Green Meadows",
+      "on": "2026-11-01",
+      "r": false,
+      "go": "announcements"
+    }
+  ]
+}

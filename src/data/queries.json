@@ -1,0 +1,20 @@
+[
+  {
+    "id": "Q-71",
+    "inv": "SI-1001",
+    "subject": "November ROI date",
+    "msg": "When will my November return be credited?",
+    "on": "2026-11-03",
+    "status": "Open",
+    "reply": ""
+  },
+  {
+    "id": "Q-70",
+    "inv": "SI-1005",
+    "subject": "Change bank account",
+    "msg": "I want to change my bank to SBI.",
+    "on": "2026-10-30",
+    "status": "Answered",
+    "reply": "Please upload a cancelled cheque. We will update it in 2 days."
+  }
+]

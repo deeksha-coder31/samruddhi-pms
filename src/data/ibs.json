@@ -1,0 +1,30 @@
+[
+  {
+    "id": "IB-BUR-01",
+    "dist": "BUR",
+    "name": "Suresh Naik",
+    "phone": "9741112233",
+    "city": "Bengaluru"
+  },
+  {
+    "id": "IB-TMK-01",
+    "dist": "TMK",
+    "name": "Manjula B",
+    "phone": "9880223344",
+    "city": "Tumakuru"
+  },
+  {
+    "id": "IB-MYS-01",
+    "dist": "MYS",
+    "name": "Prakash Rao",
+    "phone": "9945334455",
+    "city": "Mysuru"
+  },
+  {
+    "id": "IB-BGM-01",
+    "dist": "BGM",
+    "name": "Basavaraj K",
+    "phone": "9980445566",
+    "city": "Belagavi"
+  }
+]

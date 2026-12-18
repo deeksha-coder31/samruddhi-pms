@@ -1,0 +1,42 @@
+[
+  {
+    "id": "RQ-301",
+    "dist": "BGM",
+    "name": "Vinay Kulkarni",
+    "phone": "9844556677",
+    "city": "Belagavi",
+    "amount": 1000000,
+    "kind": "New investor",
+    "ib": "IB-BGM-01",
+    "on": "2026-11-02",
+    "status": "Pending",
+    "note": "Paid by NEFT, UTR attached"
+  },
+  {
+    "id": "RQ-302",
+    "dist": "BUR",
+    "name": "Divya N",
+    "phone": "9008877665",
+    "city": "Bengaluru",
+    "amount": 2000000,
+    "kind": "New investor",
+    "ib": null,
+    "on": "2026-11-03",
+    "status": "Pending",
+    "note": ""
+  },
+  {
+    "id": "RQ-303",
+    "dist": "BUR",
+    "name": "Ramesh Gowda",
+    "phone": "9876543210",
+    "city": "Bengaluru",
+    "amount": 1000000,
+    "kind": "Existing investor",
+    "ib": null,
+    "on": "2026-11-04",
+    "status": "Pending",
+    "note": "One more ID",
+    "existing": "SI-1001"
+  }
+]

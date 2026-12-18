@@ -1,0 +1,110 @@
+[
+  {
+    "code": "SI-1001-01",
+    "inv": "SI-1001",
+    "amount": 1000000,
+    "kind": "First ID",
+    "start": "2026-03-12",
+    "ib": "IB-BUR-01",
+    "bonus": "Paid",
+    "bonusOn": "2026-03-14"
+  },
+  {
+    "code": "SI-1002-01",
+    "inv": "SI-1002",
+    "amount": 1000000,
+    "kind": "First ID",
+    "start": "2026-04-05",
+    "ib": "IB-BUR-01",
+    "bonus": "Paid",
+    "bonusOn": "2026-04-07"
+  },
+  {
+    "code": "SI-1003-01",
+    "inv": "SI-1003",
+    "amount": 1000000,
+    "kind": "First ID",
+    "start": "2026-05-20",
+    "ib": "IB-TMK-01",
+    "bonus": "Paid",
+    "bonusOn": "2026-05-22"
+  },
+  {
+    "code": "SI-1004-01",
+    "inv": "SI-1004",
+    "amount": 1000000,
+    "kind": "First ID",
+    "start": "2026-06-01",
+    "ib": null
+  },
+  {
+    "code": "SI-1005-01",
+    "inv": "SI-1005",
+    "amount": 1000000,
+    "kind": "First ID",
+    "start": "2026-07-15",
+    "ib": "IB-TMK-01",
+    "bonus": "Paid",
+    "bonusOn": "2026-07-17"
+  },
+  {
+    "code": "SI-1007-01",
+    "inv": "SI-1007",
+    "amount": 1000000,
+    "kind": "First ID",
+    "start": "2026-08-02",
+    "ib": null
+  },
+  {
+    "code": "SI-1007-02",
+    "inv": "SI-1007",
+    "amount": 1000000,
+    "kind": "Additional ID",
+    "start": "2026-08-02",
+    "ib": null
+  },
+  {
+    "code": "SI-1002-02",
+    "inv": "SI-1002",
+    "amount": 1000000,
+    "kind": "Additional ID",
+    "start": "2026-08-10",
+    "ib": null
+  },
+  {
+    "code": "SI-1002-03",
+    "inv": "SI-1002",
+    "amount": 1000000,
+    "kind": "Additional ID",
+    "start": "2026-08-10",
+    "ib": null
+  },
+  {
+    "code": "SI-1001-02",
+    "inv": "SI-1001",
+    "amount": 1000000,
+    "kind": "Additional ID",
+    "start": "2026-09-05",
+    "ib": null
+  },
+  {
+    "code": "SI-1008-01",
+    "inv": "SI-1008",
+    "amount": 1000000,
+    "kind": "First ID",
+    "start": "2026-09-18",
+    "ib": "IB-MYS-01",
+    "bonus": "Paid",
+    "bonusOn": "2026-09-20"
+  },
+  {
+    "code": "SI-1006-01",
+    "inv": "SI-1006",
+    "amount": 1000000,
+    "kind": "First ID",
+    "start": "2026-10-10",
+    "ib": "IB-MYS-01",
+    "bonus": "Pending",
+    "bonusOn": null
+  }
+]

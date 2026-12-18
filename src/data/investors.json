@@ -1,0 +1,90 @@
+[
+  {
+    "id": "SI-1001",
+    "dist": "BUR",
+    "name": "Ramesh Gowda",
+    "phone": "9876543210",
+    "city": "Bengaluru",
+    "email": "ramesh.gowda@gmail.com",
+    "bank": "SBI · ****4521",
+    "kyc": "Verified",
+    "joined": "2026-03-12"
+  },
+  {
+    "id": "SI-1002",
+    "dist": "MYS",
+    "name": "Lakshmi Prasad",
+    "phone": "9845011223",
+    "city": "Mysuru",
+    "email": "lakshmi.p@gmail.com",
+    "bank": "Canara Bank · ****8810",
+    "kyc": "Verified",
+    "joined": "2026-04-05"
+  },
+  {
+    "id": "SI-1003",
+    "dist": "TMK",
+    "name": "Anil Kumar H",
+    "phone": "9900112233",
+    "city": "Tumakuru",
+    "email": "anilkumarh@gmail.com",
+    "bank": "HDFC · ****1209",
+    "kyc": "Verified",
+    "joined": "2026-05-20"
+  },
+  {
+    "id": "SI-1004",
+    "dist": "DKA",
+    "name": "Pooja Shetty",
+    "phone": "9886001122",
+    "city": "Mangaluru",
+    "email": "pooja.shetty@gmail.com",
+    "bank": "Karnataka Bank · ****3344",
+    "kyc": "Verified",
+    "joined": "2026-06-01"
+  },
+  {
+    "id": "SI-1005",
+    "dist": "DWD",
+    "name": "Mohammed Irfan",
+    "phone": "9739004455",
+    "city": "Hubballi",
+    "email": "irfan.m@gmail.com",
+    "bank": "Axis · ****7781",
+    "kyc": "Verified",
+    "joined": "2026-07-15"
+  },
+  {
+    "id": "SI-1006",
+    "dist": "BUR",
+    "name": "Shwetha M",
+    "phone": "9611223344",
+    "city": "Bengaluru",
+    "email": "shwetha.m@gmail.com",
+    "bank": "ICICI · ****6612",
+    "kyc": "Pending",
+    "joined": "2026-10-10"
+  },
+  {
+    "id": "SI-1007",
+    "dist": "SMG",
+    "name": "Venkatesh Murthy",
+    "phone": "9448123456",
+    "city": "Shivamogga",
+    "email": "venkymurthy@gmail.com",
+    "bank": "SBI · ****0098",
+    "kyc": "Verified",
+    "joined": "2026-08-02"
+  },
+  {
+    "id": "SI-1008",
+    "dist": "DVG",
+    "name": "Geetha Ramesh",
+    "phone": "9845567890",
+    "city": "Davanagere",
+    "email": "geetha.r@gmail.com",
+    "bank": "Bank of Baroda · ****2231",
+    "kyc": "Verified",
+    "joined": "2026-09-18"
+  }
+]

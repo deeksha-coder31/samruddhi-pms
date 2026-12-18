@@ -1,0 +1,20 @@
+[
+  {
+    "id": "WD-501",
+    "inv": "SI-1003",
+    "type": "Principal (SI-1003-01)",
+    "amount": 1000000,
+    "on": "2026-10-28",
+    "status": "Pending",
+    "to": "HDFC · ****1209"
+  },
+  {
+    "id": "WD-502",
+    "inv": "SI-1002",
+    "type": "ROI to bank",
+    "amount": 30000,
+    "on": "2026-10-06",
+    "status": "Approved",
+    "to": "Canara Bank · ****8810"
+  }
+]
